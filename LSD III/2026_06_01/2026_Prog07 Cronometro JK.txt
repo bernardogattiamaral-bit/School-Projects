@@ -1,0 +1,24 @@
+/*
+Cronômetro JK
+Faça o fluxograma e a codificação de um cronômetro. 
+A saída do cronômetro será mostrado no LCD conforme formato da figura abaixo. 
+Utilize dois bytes para as horas, dois bytes para os minutos e dois bytes para os segundos.
+
+Coluna LCD  1 2 3 4 5 6 7 8
+Cronômetro  H H : M M : S S
+
+Utilize o teclado do sistema para inserir as seguintes funcionalidades ao cronômetro:
+
+Tecla Função
+0 Zera o cronômetro 
+1 Dispara a contagem (start)
+2 Trava a contagem (pausa)
+3 Continua a contagem
+
+A função Zera só deve funcionar com o cronômetro parado ou travado,
+A função continua só pode funcionar com o cronômetro travado
+A função dispara só pode funcionar com o cronômetro parado
+
+Considere que o intervalo de tempo de 1s, para atualização do cronômetro, seja
+realizada por software (função de temporização).
+*/

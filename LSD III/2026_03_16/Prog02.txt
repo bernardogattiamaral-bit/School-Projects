@@ -1,0 +1,23 @@
+/*
+Prog02: Sistema de segurança
+
+1. Um sistema de segurança é constituído de 3 LEDs ligados nos pinos P1.0 a P1.2 
+   e de três chaves on/off ligadas nos pinos P2.0 a P2.2. Os leds representam níveis
+   de alarme conforme a Tabela 2.
+
+CH2 CH1 CH0   LED0 LED1 LED2 Nível de alarme
+0   0   0     0    0    0    0
+0   0   1     1    0    0    1
+0   1   0     1    0    0    1
+0   1   1     1    1    0    2
+1   0   0     1    0    0    1
+1   0   1     1    1    0    2
+1   1   0     1    1    0    2
+1   1   1     1    1    1    3
+Tabela 2 – Sensores e respetivos níveis de alarme.
+
+2. Faça a codificação em C de um sistema que monitore o estado das chaves e indique
+   nos leds o nível de alarme do sistema. Caso o sistema entre no nível 3 os 
+   leds deverão piscar, nos demais casos os leds deverão ser acionados segundo
+   condição descrita na tabela.
+*/

@@ -1,0 +1,11 @@
+/* Prog06:
+Faça a leitura de uma tecla e envie o código correspondente para o MLCD (eco).
+Ao final da linha1 reposicionar a entrada para o início da linha seguinte. 
+
+E ao final da linha2, reposicionar a entrada para o início da primeira linha.
+ 
+Não é necessário apagar o conteúdo anterior das linhas após o preenchimento da linha2.
+
+Execute o mesmo programa nos dois kits: F149 e F1611
+
+*/

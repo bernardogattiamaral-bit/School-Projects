@@ -1,0 +1,81 @@
+/*
+Cronômetro do JK
+
+a) Faça o fluxograma (ou máquina de estados) e a codificação de um cronômetro. 
+b) A saída do cronômetro será mostrada no MLCD, conforme o formato apresentado 
+na figura abaixo. Utilize dois caracteres para as horas, dois caracteres para 
+os minutos e dois caracteres para os segundos.
+
+MLCD	Colunas
+	1  2  3  4  5  6  7  8  9  10 11 12 13 14 15 16
+Linha 1	C  r  o  n  o  m  e  t  r  o     J  K			
+Linha 2	            H  H  :  M  M  :  S  S				
+
+c) Utilize o teclado do kit para inserir as seguintes funcionalidades ao cronômetro:
+      Tecla  Função
+        0    Zera o cronômetro (estado zerado)
+        1    Dispara a contagem (estado contando)
+        2    Trava a contagem (estado pausado)
+        3    Continua a contagem
+
+d) A função “Zera” só deve funcionar com o cronômetro em pausa.
+e) A função “Dispara” só pode funcionar com o cronômetro zerado.
+f) A função “Trava” só pode funcionar, obviamente, se o cronômetro estiver contando.
+g) A função “Continua” só pode funcionar com o cronômetro em pausa.
+h) O pressionar de qualquer tecla diferente das especificadas deve ser desconsiderado.
+i) Considere que o intervalo de tempo de 1s, para atualização do cronômetro, seja
+realizado por software. Você tem liberdade de utilizar qualquer função de 
+temporização. Contudo o tempo de atraso gerado deve ter o seu cálculo apresentado.
+
+Lembretes / orientações / sugestões:
+a) Todo o código fonte deve ser adequadamente comentado, inclusive cada função. 
+Não faça comentários para você, e sim para terceiros entenderem como o seu 
+programa funciona. 
+b) Evite utilizar números mágicos. Caso sejam necessários, insira um comentário 
+descrevendo de onde veio aquele número. Se foi fruto de um cálculo, a memória 
+de cálculo deverá ser apresentada. Defines costumam ajudar bastante a explicar 
+os números mágicos.
+c) Ao criar uma variável, lembre-se de adicionar um comentário explicando a 
+utilidade (ou a aplicação) da variável.
+d) Assuma como regra prática criar variáveis apenas no início de cada função. 
+Evite criar variáveis dentro de loops de repetição. Só faça isso se tiver 
+consciência das consequências. 
+e) Não se esqueça de iniciar a listagem de cada arquivo com a descrição 
+do projeto (enunciado). Os arquivos de biblioteca também devem ter cabeçalhos.
+f) Aproveite os recursos disponibilizados pelo Módulo LCD: (a)Só atualize o 
+display se a informação foi realmente alterada. (b) A escrita de caracteres 
+em posições consecutivas não precisa de reposicionamento do cursor.
+g) Microcontroladores de baixo custo, normalmente dispõe de pouca memória 
+ROM e ainda menos memória RAM, sendo assim, evite a criação desnecessária 
+de variáveis, e busque implementações que evitem a repetição de porções de código.
+h) A criação de variáveis globais só poderá ser feita se não houver outra 
+solução possível. A passagem de parâmetros para funções costuma ser uma 
+destas soluções.
+
+
+Máquina de estados
+
+A máquina de estados finitos (FSM) é mais um dos métodos que auxiliam a 
+descrição de projetos de sistemas sequenciais. Ela pode ser utilizada 
+tanto para a construção de circuitos digitais sequencias como para programas
+de computador, dentre outras aplicações.
+A representação gráfica de um FSM é feita por um “Diagrama de estados”. 
+A ideia principal é descrever como o sistema reage a uma alteração da(s) 
+entrada(s). Cada nova situação que sistema assume, batizamos de “estado”.
+Ao consultar a literatura, você encontrará vários modelos FSM com maior 
+ou menor nível de detalhamento do comportamento das entradas e saídas do 
+sistema que ele se propõe a representar.
+Aqui utilizaremos uma versão simplificada da FSM, pois o nosso sistema, 
+o cronômetro, tem apenas uma entrada (o teclado) e uma saída (o módulo LCD).
+Os elementos presentes são:
+a) Círculo totalmente preenchido: indica o início de funcionamento do sistema, 
+que ocorre após o reset do processador.
+b) Círculos com texto: representam os estados, ou seja, as situações de 
+funcionamento do sistema. No nosso caso são: zerado, contando e pausado.
+c) As setas representam a reação do sistema a uma variação da entrada, 
+ou seja, às teclas digitadas. A entrada que gerou esta reação é especificada 
+logo acima da seta.
+d) Setas que saem de um estado e retornam para o mesmo estado, indicam uma 
+condição de estabilidade.
+*/
+

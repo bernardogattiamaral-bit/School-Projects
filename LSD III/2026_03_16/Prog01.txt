@@ -1,0 +1,20 @@
+/*
+Prog01: Relé de falta de fase
+Motores que são alimentados por um sistema trifásico só devem funcionar ser as
+3 fases estiverem fornecendo energia. A falta de uma fase compromete severamente
+o funcionamento do motor.
+
+Elabore um sistema de monitoramento das 3 fases para que o funcionamento do 
+motor só seja habilitado se houver a alimentação das 3 fases.
+
+Considere que as seguintes entradas já tiveram os seus sinais condicionados
+e que o nível 1 indica a presença da alimentação da fase correspondente.
+P1.0 = Fase A
+P1.1 = Fase B
+P1.2 – Fase C
+
+Utilize a saída P1.7 como a saída que vai fornecer o nível 1 para habilitar
+o funcionamento do motor.
+*/
+
+
